@@ -260,14 +260,14 @@ def build_kids():
         <div class="lesson-icon">🌟</div>
         <h3>子役・ジュニアレッスン</h3>
         <p>3歳〜中学生対象。歌・演技・表現力を総合的に指導。おうちでの練習の見方も保護者の方にお伝えします。優秀な生徒へはオーディション紹介やマネージメントサポートも。</p>
-        <div class="lesson-price">¥4,500<span> / 25分　</span>¥9,000<span> / 50分</span></div>
+        <div class="lesson-price">¥5,500<span> / 25分　</span>¥11,000<span> / 50分</span></div>
       </div>
       <div class="lesson-card yellow">
         <div class="lesson-badge">書類・動画・本番</div>
         <div class="lesson-icon">⭐</div>
         <h3>オーディション対策</h3>
         <p>楽曲選び・書類の書き方・動画の撮り方から当日の心構えまで一貫サポート。劇団四季・アニー・ミュージカル子役の公募に対応。</p>
-        <div class="lesson-price">¥4,500<span> / 25分　</span>¥9,000<span> / 50分</span></div>
+        <div class="lesson-price">¥5,500<span> / 25分　</span>¥11,000<span> / 50分</span></div>
       </div>
     </div>
     <div class="ticket"><div class="ticket-label">10回券</div><div class="ticket-price">¥100,000</div><div class="ticket-sub">50分レッスン×10回　有効期限6ヶ月</div></div>
@@ -277,8 +277,8 @@ def build_kids():
 '''
     body += testimonials([T_RI, T_KT])
     body += faq([FAQ["kids"], FAQ["parent"], FAQ["audition"], FAQ["online"], FAQ["cancel"]])
-    body += booking([("子役・ジュニアレッスン","子役・ジュニア","3歳〜中学生","¥4,500/25分・¥9,000/50分"),
-                     ("オーディション対策（子ども）","オーディション対策","書類・動画・本番","¥4,500/25分・¥9,000/50分")],
+    body += booking([("子役・ジュニアレッスン","子役・ジュニア","3歳〜中学生","¥5,500/25分・¥11,000/50分"),
+                     ("オーディション対策（子ども）","オーディション対策","書類・動画・本番","¥5,500/25分・¥11,000/50分")],
                     "お子さんのお名前と年齢を「ご要望」欄にご記入ください🌸")
     return head("子役・ジュニアレッスン | VoiceGrace 酒井翔子", "子役・ミュージカルを目指すお子さんのレッスン。四季・アニー合格実績。川崎／オンライン。") + nav("kids.html") + body + footer()
 
